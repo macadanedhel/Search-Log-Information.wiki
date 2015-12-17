@@ -6,7 +6,7 @@ Suponiendo que existe la base de datos. Que el modo de ejecución es igual si ex
 
 ***
 ```
-./search.logs.v.1.0.py -c -g -f log3.txt 
+./search.logs.v.1.0.py -c -g -f log3.txt -l
 
 
 
@@ -38,7 +38,12 @@ Suponiendo que existe la base de datos. Que el modo de ejecución es igual si ex
 [21] - - - - - - - - j - - j - - + * j - * - - 
 
 	15 Lines with paths
-	21 Lines readed
+	21 Lines read
+
+
+
+   eof
 ```
 ***
-Vemos cómo actualiza la base de datos, da de alta los nuevos valores, 
+Vemos cómo actualiza la base de datos, da de alta los nuevos valores, actualiza la información de los nodos.
+Ha leído 21 líneas y ha cargado 15, eso supone que existe multilínea.
