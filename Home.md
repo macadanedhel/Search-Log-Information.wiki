@@ -2,11 +2,14 @@
 
 ## Parseo del fichero
 
-Suponiendo que existe la base de datos. Que el modo de ejecución es igual si existe o no : 
+Suponiendo que existe la base de datos. El modo de ejecución es igual si existe o no 
+
+La información que parsea es [log3.txt](https://github.com/macadanedhel/Search-Log-Information/wiki/Datos-originales-del-ejemplo)
+: 
 
 ***
 ```
-./search.logs.v.1.0.py -c -g -f log3.txt -l
+./search.logs.v.1.0.py -c -g -f log1.txt -l
 
 
 
@@ -15,35 +18,64 @@ Suponiendo que existe la base de datos. Que el modo de ejecución es igual si ex
 ('Managed error :[3.1]:', OperationalError('table t_CHANGES already exists',))
 
 [0] 
-[1] + * + * + * + * + * + * + * j + * + * j j + * + * + * j + * + * j j + * + * 
-[2] - - + * + * + * j + * X + * + * j + * j j + * + * + * + * + * + * + * 
-[3] - - - - - - - - - - - - + * j - * - - j j - - - - - - j - - - - j j - - - - 
-[4] - - - - - - - - - - + * - * j - - - - j j - - + * - * j - - + * j j - * - - 
-[5] - - - - - - - - - - - - - * j - - - - j j - - - - - - j - - - - j j - - - - 
-[6] - - - - - - - - - - + * - * j - - + * j j + * + * 
-[7] 
-[8] - - + * + * + * + * + * + * + * + * + * + * + * + * 
+[1] + * + * + * + * j j + * j + * j + * j + * 
+[2] - - - - - - + * j + * j + * j + * 
+[3] - - + * + * + * 
+[4] - - - - - - + * + * + * 
+[5] - - - - - - + * + * + * 
+[6] - - - - - - + * + * 
+[7] - - - - - - - - 
+[8] 
 [9] 
-[10] - - + * - * - * - - - - + * + * + * + * j + * - * + * 
+[10] 
 [11] 
-[12] - - + * - * - - - - - - - - - - - - - - - - - - - - 
-[13] 
-[14] - - - - - * - - - - - - - - - - - - - - j - - - - - - 
-[15] 
-[16] - - + * + * - * - - - - + * - * + * + * + * + * + * + * + * 
-[17] 
-[18] - - - - - - - - - - - - - - - - - - - - j + * - * + * 
-[19] - - - - - - + * j + * j + * + * j + * + * 
-[20] - - - - - - - - j - - j - - + * j - * - - 
-[21] - - - - - - - - j - - j - - + * j - * - - 
+[12] 
+[13] - - + * + * + * j + * + * + * + * + * + * + * + * j + * + * + * + * + * + * + * 
+[14] - - - - - - + * + * + * + * 
+[15] - - - - - - + * - * + * + * 
+[16] - - - - - - + * j + * - * + * 
+[17] - - - - - - - - j - - j + * - * 
+[18] - - - - - - + * + * + * 
+[19] - - - - - - + * + * + * 
+[20] - - - - - - + * j + * j + * + * j + * + * 
+[21] - - - - - - j - - + * + * + * j + * j + * j + * j + * j + * 
+[22] - - - - - - j + * + * j + * - * + * j + * + * 
+[23] - - - - - - + * j + * j - * j j + * + * 
+[24] - - - - - - j + * j j + * j j j + * j j + * + * + * + * 
+[25] - - - - - - + * + * j + * 
+[26] - - - - - - + * j + * + * - * j + * 
+[27] - - - - - - - - - - j - - 
+[28] - - - - - - - - j - - - - - - j - - 
+[29] - - - - - - + * j + * j + * + * j + * + * 
+[30] - - - - - - - - j - - j - - + * j - * - - 
+[31] - - - - - - - - j - - j - - + * j - * - - 
+[32] - - - - - - + * - * + * j + * j + * + * 
+[33] - - - - - - + * j + * j + * j + * + * + * j j + * + * + * + * + * + * + * 
+[34] - - - - - - + * 
+[35] - - - - - - + * j + * 
+[36] - - - - - - - - j + * + * j j + * 
+[37] - - - - - - + * 
+[38] - - - - - - j + * + * j + * j + * 
+[39] - - - - - - - - + * + * + * j + * + * 
+[40] - - - - - - j + * + * j - * j + * 
+[41] - - - - - - - - - - - - - - j - - - - 
+[42] - - - - - - j - - - - j - - j - - 
+[43] - - - - - - j - - + * j - * j - - 
+[44] - - - - - - j - - + * j - * j - - 
+[45] - - - - - - j + * j j + * + * + * + * 
+[46] - - - - - - j + * j + * + * j + * + * + * 
+[47] - - - - - - - - j - - j + * + * + * j + * j + * j + * + * j + * + * 
+[48] - - - - - - + * + * + * + * 
+[49] - - - - - - + * + * j + * j + * + * + * + * 
+[50] - - - - - - + * + * + * + * j + * + * j j + * + * + * j + * + * j j + * + * 
 
-	15 Lines with paths
-	21 Lines read
-
-
+	45 Lines with paths
+	50 Lines read
 
    eof
 ```
 ***
 Vemos cómo actualiza la base de datos, da de alta los nuevos valores, actualiza la información de los nodos.
-Ha leído 21 líneas y ha cargado 15, eso supone que existe multilínea.
+Ha leído 50 líneas y ha cargado 45, eso supone que existe multilínea.
+
+
