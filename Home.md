@@ -68,7 +68,7 @@ La información que parsea es [log.txt](https://github.com/macadanedhel/Search-L
 [48] - - - - - - + * + * + * + * 
 [49] - - - - - - + * + * j + * j + * + * + * + * 
 [50] - - - - - - + * + * + * + * j + * + * j j + * + * + * j + * + * j j + * + * 
-
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 	45 Lines with paths
 	50 Lines read
 
@@ -77,6 +77,8 @@ La información que parsea es [log.txt](https://github.com/macadanedhel/Search-L
 ***
 Vemos cómo actualiza la base de datos, da de alta los nuevos valores, actualiza la información de los nodos.
 Ha leído 50 líneas y ha cargado 45, eso supone que existe multilínea.
+
+Los J son los valores que salta, las stop words, artículos y cosas así que no aportan valor.
 
 Se podría comprobar el fichero para ver ese típo de multilínea en [ejecutando el mismo script con distintas opciones](https://github.com/macadanedhel/Search-Log-Information/wiki/Multilinea-en-el-ejemplo) 
 
@@ -93,6 +95,6 @@ En este momento se han creado en **./img/** dos ficheros
 
 Con el segundo fichero podemos hacer lo que se nos ocurra tal y como explican el web del producto y con el comando dot.
 En mi equipo con ristretto se visualiza lo siguiente:
-
+[[https://github.com/macadanedhel/Search-Log-Information/branches/img/graph.svg|alt=Log RAW]]
 
 
