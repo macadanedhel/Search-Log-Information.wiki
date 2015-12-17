@@ -78,4 +78,6 @@ La información que parsea es [log.txt](https://github.com/macadanedhel/Search-L
 Vemos cómo actualiza la base de datos, da de alta los nuevos valores, actualiza la información de los nodos.
 Ha leído 50 líneas y ha cargado 45, eso supone que existe multilínea.
 
+Se podría comprobar el fichero para ver ese típo de multilínea en [ejecutando el mismo script con distintas opciones](https://github.com/macadanedhel/Search-Log-Information/wiki/Multilinea-en-el-ejemplo) 
 
+Del mismo modo se podría comprobar la existencia de información "sensible" [dentro del log] (https://github.com/macadanedhel/Search-Log-Information/wiki/Amenazas-en-el-ejemplo)
