@@ -97,4 +97,53 @@ Con el segundo fichero podemos hacer lo que se nos ocurra tal y como explican el
 En mi equipo con ristretto se visualiza lo siguiente:
 [[https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/img/graph.png|alt=Log RAW]]
 
+Para verlo chulo pulsa el link al [svg](https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/img/graph.png)  
 
+Posteriormente podemos normalizar el grafo, sabemos que es 4 el factor común. Si se ejecuta la opción se puede ver ...
+***
+./search.logs.v.1.0.py -gn -j 4
+
+= = = = = = # + + * + *
+= = = = = # + + * + * + *
+= = = = = # + + *
+= = = # + + *
+= = = # + + *
+= = = # + + *
+= = = = = = = = = = = = = = = = # + + *
+= = = # + + *
+= = = # + + *
+= = = # + + *
+= = = = # + + *
+= = = # + + * +
+= *
+= = = = = = # + + *
+= = = # + + * +
+= *
+= = = # + + *
+= = = = = = = # + + *
+= = = # + + *
+= = = # + + * +
+= *
+= = = = = # + + *
+= = = = = = = = = = = = = # + + *
+= = = = # + + *
+= = = = = = # + + *
+= = = = = # + + *
+= = = = = # + + *
+= = = = = = = = = = # + + *
+= = = = # + + *
+= = = = = = = # + + *
+= = = = = = = = = = = = = # + + *
+
+   eof
+***
+La transformación queda de la siguiente forma:
+[[https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/img/graph.clean.png|alt=Log RAW]]
+
+Para verlo chulo pulsa el link al [svg](https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/img/graph.clean.png)  
+
+Por último ejecutando [./search.logs.v.1.0.py -sg](https://github.com/macadanedhel/Search-Log-Information/wiki/logs-desde-el-grafo-normalizado) obtenemos el fichero ordenado
+
+# ¿Y ahora?
+
+Lo primero sacar los campos variables y luego la imaginación...
