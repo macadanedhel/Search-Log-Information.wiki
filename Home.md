@@ -4,12 +4,12 @@
 
 Suponiendo que existe la base de datos. El modo de ejecución es igual si existe o no 
 
-La información que parsea es [log3.txt](https://github.com/macadanedhel/Search-Log-Information/wiki/Datos-originales-del-ejemplo)
+La información que parsea es [log.txt](https://github.com/macadanedhel/Search-Log-Information/wiki/Datos-originales-del-ejemplo)
 : 
 
 ***
 ```
-./search.logs.v.1.0.py -c -g -f log1.txt -l
+./search.logs.v.1.0.py -c -g -f log.txt -l
 
 
 
