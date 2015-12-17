@@ -44,7 +44,7 @@ La información que parsea es [log.txt](https://github.com/macadanedhel/Search-L
 [24] - - - - - - j + * j j + * j j j + * j j + * + * + * + * 
 [25] - - - - - - + * + * j + * 
 [26] - - - - - - + * j + * + * - * j + * 
-[27] - - - - - - - - - - j - - 
+[27] - - - - - - - - - - j - - dentro del log
 [28] - - - - - - - - j - - - - - - j - - 
 [29] - - - - - - + * j + * j + * + * j + * + * 
 [30] - - - - - - - - j - - j - - + * j - * - - 
@@ -81,3 +81,18 @@ Ha leído 50 líneas y ha cargado 45, eso supone que existe multilínea.
 Se podría comprobar el fichero para ver ese típo de multilínea en [ejecutando el mismo script con distintas opciones](https://github.com/macadanedhel/Search-Log-Information/wiki/Multilinea-en-el-ejemplo) 
 
 Del mismo modo se podría comprobar la existencia de información "sensible" [dentro del log] (https://github.com/macadanedhel/Search-Log-Information/wiki/Amenazas-en-el-ejemplo)
+
+Para visualizar la información de este fichero ejecutamos nuevamente 
+```
+./search.logs.v.1.0.py -vg 
+```
+En este momento se han creado en **./img/** dos ficheros 
+
+- graph.svg
+- graph.dot
+
+Con el segundo fichero podemos hacer lo que se nos ocurra tal y como explican el web del producto y con el comando dot.
+En mi equipo con ristretto se visualiza lo siguiente:
+
+
+
