@@ -95,6 +95,6 @@ En este momento se han creado en **./img/** dos ficheros
 
 Con el segundo fichero podemos hacer lo que se nos ocurra tal y como explican el web del producto y con el comando dot.
 En mi equipo con ristretto se visualiza lo siguiente:
-[[https://github.com/macadanedhel/Search-Log-Information/branches/img/graph.svg|alt=Log RAW]]
+[[https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/img/graph.png|alt=Log RAW]]
 
 
