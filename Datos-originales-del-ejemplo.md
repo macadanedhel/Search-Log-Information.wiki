@@ -9,7 +9,7 @@ Los datos del fichero son los siguientes:
 21/7/2015 08:54:51.784 sHn4wdvor2fghdqrvVfc7y2 WebContainer : 2 Origen: 192.168.1.1 (192.168.1.1) 
 21/7/2015 08:54:51.784 sHn4wdvor2fghdqrvVfc7y2 WebContainer : 2 Usuario: AA00000
 21/7/2015 08:54:51.784 sHn4wdvor2fghdqrvVfc7y2 WebContainer : 2 *******************************************************************************************
-21/7/2015 09:32:34.356 OXJqJcz6VR1Prfv96ksIrA- WebContainer : 5 Grupo de sistemas: PRDGRP
+21/7/2015 09:32:34.356 OXJqJcz6VR1Prfv96ksIrA- WebContainer : 5 Grupo de sistemas: GRUPOSISTEMAS
 Sistema: -
 Timeout: 40000
 Num. máximo de resultados: 50
