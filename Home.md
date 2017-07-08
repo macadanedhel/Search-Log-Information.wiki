@@ -138,9 +138,8 @@ Posteriormente podemos normalizar el grafo, sabemos que es 4 el factor común. S
    eof
 ***
 La transformación queda de la siguiente forma:
-[[https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/00.  V.1/img/graph.clean.png|alt=Log RAW]]
-
-Para verlo chulo pulsa el link al [svg](https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/00%20.V.1/img/graph.clean.png)  
+![graph clean](https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/00.%20V.1/img/graph.clean.png)
+Para verlo chulo pulsa el link al [svg](https://raw.githubusercontent.com/macadanedhel/Search-Log-Information/master/branches/00.%20V.1/img/graph.clean.svg)  
 
 Por último ejecutando [./search.logs.v.1.0.py -sg](https://github.com/macadanedhel/Search-Log-Information/wiki/logs-desde-el-grafo-normalizado) obtenemos el fichero ordenado
 
